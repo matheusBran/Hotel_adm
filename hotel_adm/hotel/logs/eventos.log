@@ -1,0 +1,10 @@
+LOG: Estrutura do hotel criada
+LOG: Hospede cadastrado
+LOG: Quarto cadastrado
+LOG: Informacoes mostradas
+LOG: Arquivo JSON criado
+LOG: Backup de hospedes e quartos criado
+LOG: Permissoes verificadas
+LOG: Tentativa de cadastro com ID duplicado
+LOG: Tentativa de cadastro com numero de quarto duplicado
+LOG: Sistema encerrado
